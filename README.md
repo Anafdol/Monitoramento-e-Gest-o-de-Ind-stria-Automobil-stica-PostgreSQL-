@@ -27,9 +27,7 @@ monitoramento-industrial-postgresql/
 ├── README.md
 ├── .gitignore
 ├── docs/
-│   ├── Relatorio_Projeto_Final_BD.pdf      # Relatório completo do projeto (modelagem, SQL e evidências)
-│   └── roteiro_apresentacao.md             # Roteiro de apresentação presencial (8 a 10 min)
-├── sql/
+│   ├── sql/
 │   ├── Query_Gerais_do_Projeto.sql         # Script principal: DDL, cargas de exemplo, trigger, views, rotinas e roles
 │   ├── 8_Consultas_SQL.sql                 # 8 consultas analíticas e operacionais
 │   ├── Consultas_Views.sql                 # Consultas às views vw_alertas_detalhados e vw_resumo_leituras

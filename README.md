@@ -2,7 +2,7 @@
 
 Projeto Final da disciplina de **Banco de Dados** do curso de **Engenharia de Computação** (Faculdade de Engenharia Elétrica — Universidade Federal de Uberlândia).
 
-- **Aluna:** Ana Flávia de Oliveira (`12411ECP025`)
+- **Aluna:** Ana Flávia de Oliveira 
 - **Professor:** Márcio Jose Cunha
 - **SGBD:** PostgreSQL 17 (pgAdmin 4)
 
